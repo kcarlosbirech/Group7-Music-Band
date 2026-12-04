@@ -274,4 +274,81 @@ nav ul li a:hover {
 #tour td a:hover {
     background-color: #ffffff;
     color: #101010;
+}/* Commit 16: Style Music Player */
+
+#music {
+    background-color: #151515;
+    text-align: center;
+}
+
+#music h2 {
+    color: #00d4ff;
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.music-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.music-card {
+    background-color: #202020;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    transition: transform 0.3s ease;
+}
+
+.music-card:hover {
+    transform: translateY(-5px);
+}
+
+.music-card img {
+    width: 100%;
+    max-width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 0 auto 15px;
+}
+
+.music-card h3 {
+    color: #00d4ff;
+    font-size: 22px;
+}
+
+.music-card p {
+    color: #cccccc;
+}
+
+/* Audio player container */
+.audio-player {
+    background-color: #202020;
+    border: 1px solid #00d4ff;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 35px;
+}
+
+.audio-player h3 {
+    color: #00d4ff;
+    margin-bottom: 20px;
+}
+
+.audio-track {
+    background-color: #303030;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.audio-track h4 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.audio-track audio {
+    width: 100%;
+    max-width: 500px;
 }
