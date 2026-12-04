@@ -274,9 +274,94 @@
 </section>
 
         <!-- Fan Club Section -->
-        <section id="signup">
-            <h2>Join Our Fan Club</h2>
-        </section>
+        <!-- Fan Registration Section -->
+<section id="signup" class="signup-section">
+
+    <h2>Join Our Fan Club</h2>
+
+    <p>
+        Become part of The Rhythm Band community.
+        Register to receive music updates and concert news.
+    </p>
+
+    <div class="signup-container">
+
+        <form id="signupForm">
+
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="country">Country</label>
+
+                <select id="country" name="country" required>
+
+                    <option value="">Select your country</option>
+                    <option value="Kenya">Kenya</option>
+                    <option value="Uganda">Uganda</option>
+                    <option value="Tanzania">Tanzania</option>
+                    <option value="Other">Other</option>
+
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        name="terms"
+                        required
+                    >
+                    I agree to join the fan community.
+                </label>
+            </div>
+
+            <button type="submit">
+                Register Now
+            </button>
+
+        </form>
+
+        <p id="formMessage"></p>
+
+    </div>
+
+</section>
 
     </main>
 
