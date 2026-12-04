@@ -215,4 +215,63 @@ nav ul li a:hover {
     color: #cccccc;
     font-size: 16px;
     margin: 5px 10px;
+}/* Commit 15: Style Tour Dates Table */
+
+#tour {
+    background-color: #101010;
+    text-align: center;
+}
+
+#tour h2 {
+    color: #00d4ff;
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+#tour table {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #202020;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#tour th {
+    background-color: #00d4ff;
+    color: #101010;
+    padding: 18px 15px;
+    font-size: 16px;
+    text-align: left;
+}
+
+#tour td {
+    padding: 16px 15px;
+    color: #ffffff;
+    border-bottom: 1px solid #444444;
+    text-align: left;
+}
+
+#tour tr:hover td {
+    background-color: #303030;
+}
+
+#tour tr:last-child td {
+    border-bottom: none;
+}
+
+#tour td a {
+    display: inline-block;
+    background-color: #00d4ff;
+    color: #101010;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+#tour td a:hover {
+    background-color: #ffffff;
+    color: #101010;
 }
