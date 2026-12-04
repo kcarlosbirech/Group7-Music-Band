@@ -59,4 +59,24 @@ if (countdownDisplay) {
 
     const countdownInterval = setInterval(updateCountdown, 1000);
 }
+/* Commit 23: Add Play Music Functionality */
+
+const bandAudio = document.getElementById("bandAudio");
+const playButton = document.getElementById("playButton");
+
+if (bandAudio && playButton) {
+
+    playButton.addEventListener("click", function () {
+
+        bandAudio.play()
+            .then(function () {
+                console.log("Music is playing!");
+            })
+            .catch(function (error) {
+                console.log("Unable to play music:", error);
+            });
+
+    });
+
+}
 });
