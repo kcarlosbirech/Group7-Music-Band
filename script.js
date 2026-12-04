@@ -78,5 +78,15 @@ if (bandAudio && playButton) {
 
     });
 
+}// Commit 24: Add Pause Music Functionality
+
+const audio = document.querySelector(".audio-player audio");
+const pauseButton = document.getElementById("pauseButton");
+
+if (audio && pauseButton) {
+    pauseButton.addEventListener("click", function () {
+        audio.pause();
+        console.log("Music paused.");
+    });
 }
 });
