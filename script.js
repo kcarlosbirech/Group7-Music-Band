@@ -88,5 +88,32 @@ if (audio && pauseButton) {
         audio.pause();
         console.log("Music paused.");
     });
+}// Commit 25: Custom Audio Controls
+
+const bandAudio = document.getElementById("bandAudio");
+const playButton = document.getElementById("playButton");
+const pauseButton = document.getElementById("pauseButton");
+const stopButton = document.getElementById("stopButton");
+
+// Play music
+if (bandAudio && playButton) {
+    playButton.addEventListener("click", function () {
+        bandAudio.play();
+    });
+}
+
+// Pause music
+if (bandAudio && pauseButton) {
+    pauseButton.addEventListener("click", function () {
+        bandAudio.pause();
+    });
+}
+
+// Stop music and return to the beginning
+if (bandAudio && stopButton) {
+    stopButton.addEventListener("click", function () {
+        bandAudio.pause();
+        bandAudio.currentTime = 0;
+    });
 }
 });

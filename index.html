@@ -207,22 +207,31 @@
         <!-- Music Section -->
         <!-- Music Section -->
 <!-- Audio Player -->
+<!-- Custom Audio Player -->
 <div class="audio-player">
     <h3>Listen to Our Latest Song</h3>
 
     <div class="audio-track">
         <h4>Rhythm of Life</h4>
 
-        <audio id="bandAudio" controls preload="metadata">
-    <source src="song.mp3" type="audio/mpeg">
-    Your browser does not support audio.
-</audio>
-<button id="pauseButton" type="button">
-    Pause Music
-</button>
-<button type="button" id="playButton">
-    Play Music
-</button>
+        <audio id="bandAudio" preload="metadata">
+            <source src="music/song.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+        </audio>
+
+        <div class="audio-controls">
+            <button id="playButton" type="button">
+                Play
+            </button>
+
+            <button id="pauseButton" type="button">
+                Pause
+            </button>
+
+            <button id="stopButton" type="button">
+                Stop
+            </button>
+        </div>
     </div>
 </div>
 
