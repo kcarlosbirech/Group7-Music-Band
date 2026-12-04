@@ -14,5 +14,49 @@ document.addEventListener("DOMContentLoaded", function () {
     if (homeSection && musicSection && signupSection) {
         console.log("Website sections connected successfully!");
     }
+/* Commit 22: Create Concert Countdown Timer */
 
+// Set the next concert date
+const concertDate = new Date("December 20, 2026 18:00:00").getTime();
+
+// Find the countdown display
+const countdownDisplay = document.getElementById("concertCountdown");
+
+if (countdownDisplay) {
+
+    function updateCountdown() {
+
+        const now = new Date().getTime();
+        const distance = concertDate - now;
+
+        if (distance <= 0) {
+            countdownDisplay.textContent = "The concert has started!";
+            clearInterval(countdownInterval);
+            return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor(
+            (distance % (1000 * 60 * 60 * 24)) /
+            (1000 * 60 * 60)
+        );
+        const minutes = Math.floor(
+            (distance % (1000 * 60 * 60)) /
+            (1000 * 60)
+        );
+        const seconds = Math.floor(
+            (distance % (1000 * 60)) / 1000
+        );
+
+        countdownDisplay.textContent =
+            days + " Days : " +
+            hours + " Hours : " +
+            minutes + " Minutes : " +
+            seconds + " Seconds";
+    }
+
+    updateCountdown();
+
+    const countdownInterval = setInterval(updateCountdown, 1000);
+}
 });
