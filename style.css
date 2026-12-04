@@ -64,4 +64,44 @@ img {
 ::selection {
     background-color: #00d4ff;
     color: #101010;
+}/* Commit 12: Navigation Bar Styling */
+
+header {
+    width: 100%;
+    background-color: #181818;
+    padding: 20px 8%;
+    border-bottom: 1px solid #333333;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav .logo {
+    color: #00d4ff;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #00d4ff;
 }
