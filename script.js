@@ -138,5 +138,30 @@ if (fanForm && fullnameInput && formMessage) {
             formMessage.style.color = "green";
         }
     });
+}// Commit 27: Validate Email Address
+
+const emailInput = document.getElementById("email");
+
+if (fanForm && emailInput && formMessage) {
+    fanForm.addEventListener("submit", function (event) {
+        const email = emailInput.value.trim();
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailPattern.test(email)) {
+            event.preventDefault();
+
+            formMessage.textContent =
+                "Please enter a valid email address.";
+
+            formMessage.style.color = "red";
+            emailInput.focus();
+        } else {
+            formMessage.textContent =
+                "Email address is valid!";
+
+            formMessage.style.color = "green";
+        }
+    });
 }
 });
