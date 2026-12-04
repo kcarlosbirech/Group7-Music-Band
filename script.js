@@ -115,5 +115,28 @@ if (bandAudio && stopButton) {
         bandAudio.pause();
         bandAudio.currentTime = 0;
     });
+}// Commit 26: Validate Fan Name
+
+const fanForm = document.getElementById("signupForm");
+const fullnameInput = document.getElementById("fullname");
+const formMessage = document.getElementById("formMessage");
+
+if (fanForm && fullnameInput && formMessage) {
+    fanForm.addEventListener("submit", function (event) {
+        const fullname = fullnameInput.value.trim();
+
+        if (fullname.length < 3) {
+            event.preventDefault();
+
+            formMessage.textContent =
+                "Please enter a name with at least 3 characters.";
+
+            formMessage.style.color = "red";
+            fullnameInput.focus();
+        } else {
+            formMessage.textContent = "Name looks good!";
+            formMessage.style.color = "green";
+        }
+    });
 }
 });
