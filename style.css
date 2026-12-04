@@ -351,4 +351,80 @@ nav ul li a:hover {
 .audio-track audio {
     width: 100%;
     max-width: 500px;
+}/* Commit 17: Style Fan Registration Form */
+
+#signup {
+    background-color: #101010;
+    text-align: center;
+}
+
+#signup h2 {
+    color: #00d4ff;
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+#signupForm {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 35px;
+    background-color: #202020;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+#signupForm label {
+    display: block;
+    color: #ffffff;
+    font-weight: bold;
+    margin: 18px 0 8px;
+}
+
+#signupForm input,
+#signupForm select {
+    width: 100%;
+    padding: 13px;
+    background-color: #303030;
+    color: #ffffff;
+    border: 1px solid #555555;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+#signupForm input:focus,
+#signupForm select:focus {
+    border-color: #00d4ff;
+    box-shadow: 0 0 5px rgba(0, 212, 255, 0.4);
+}
+
+#signupForm input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+    accent-color: #00d4ff;
+}
+
+#signupForm button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: #00d4ff;
+    color: #101010;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+#signupForm button:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+#formMessage {
+    margin-top: 15px;
+    text-align: center;
 }
