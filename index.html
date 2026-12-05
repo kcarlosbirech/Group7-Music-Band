@@ -40,6 +40,21 @@
 <section id="home" class="hero">
 
     <div class="hero-content">
+        <div class="band-gallery">
+
+    <img src="images/01-band-performing.png" alt="Band performing">
+
+    <img src="images/02-band-members.png" alt="Band members">
+
+    <img src="images/03-singer.png" alt="Singer">
+
+    <img src="images/04-guitarist-and-drummer.png" alt="Guitarist and drummer">
+
+    <img src="images/05-concert-audience.png" alt="Concert audience">
+
+    <img src="images/06-album-cover.png" alt="Album cover">
+
+</div>
 
         <p class="hero-subtitle">
             OFFICIAL MUSIC BAND WEBSITE
@@ -75,6 +90,8 @@
 
         <!-- Members Section -->
         <!-- Members Section -->
+
+<!-- Members Section -->
 <section id="members" class="members-section">
 
     <h2>Meet Our Band Members</h2>
@@ -88,7 +105,8 @@
         <!-- Member 1 -->
         <div class="member-card">
 
-            <img src="images/member1.jpg" alt="David Johnson, lead singer">+
+            <img src="images/03-singer.png"
+                 alt="Lead Singer">
 
             <h3>David Johnson</h3>
 
@@ -104,7 +122,8 @@
         <!-- Member 2 -->
         <div class="member-card">
 
-            <img src="images/member2.jpg" alt="Michael Brown, lead guitarist">
+            <img src="images/04-guitarist-and-drummer.png"
+                 alt="Guitarist">
 
             <h3>Michael Brown</h3>
 
@@ -120,7 +139,8 @@
         <!-- Member 3 -->
         <div class="member-card">
 
-            <img src="images/member3.jpg" alt="James Wilson, drummer">
+            <img src="images/02-band-members.png"
+                 alt="Band Members">
 
             <h3>James Wilson</h3>
 
@@ -137,17 +157,23 @@
 
 </section>
 
+
+            
+
         <!-- Tour Section -->
         <!-- Tour Dates Section -->
-<section id="tour" class="tour-section">
-    <!-- Concert Countdown Timer -->
-<div class="countdown-container">
-    <h3>Next Concert Starts In:</h3>
 
-    <div id="concertCountdown">
-        Calculating countdown...
+<!-- Tour Dates Section -->
+<section id="tour" class="tour-section">
+
+    <!-- Concert Countdown Timer -->
+    <div class="countdown-container">
+        <h3>Next Concert Starts In:</h3>
+
+        <div id="concertCountdown">
+            Calculating countdown...
+        </div>
     </div>
-</div>
 
     <h2>Upcoming Concerts</h2>
 
@@ -159,7 +185,6 @@
     <div class="tour-container">
 
         <table>
-
             <thead>
                 <tr>
                     <th>Date</th>
@@ -171,7 +196,6 @@
             </thead>
 
             <tbody>
-
                 <tr>
                     <td>20 December 2026</td>
                     <td>Winter Music Festival</td>
@@ -195,102 +219,107 @@
                     <td>Mombasa, Kenya</td>
                     <td><a href="#signup">Join Us</a></td>
                 </tr>
-
             </tbody>
-
         </table>
 
     </div>
 
 </section>
 
+
         <!-- Music Section -->
         <!-- Music Section -->
-<!-- Audio Player -->
-<!-- Custom Audio Player -->
-<div class="audio-player">
-    <h3>Listen to Our Latest Song</h3>
+         <!-- Audio Player -->
+ <!-- Music Section -->
+<section id="music" class="music-section">
 
-    <div class="audio-track">
-        <h4>Rhythm of Life</h4>
+    <!-- Audio Player -->
+    <div class="audio-player">
+        <h3>Listen to Our Latest Song</h3>
 
-        <audio id="bandAudio" preload="metadata">
-            <source src="music/song.mp3" type="audio/mpeg">
-            Your browser does not support audio playback.
-        </audio>
+        
+<div class="audio-track">
+    <h4>Rhythm of Life</h4>
 
-        <div class="audio-controls">
-            <button id="playButton" type="button">
-                Play
-            </button>
+    <audio id="bandAudio" preload="metadata">
+        <source src="music/song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
 
-            <button id="pauseButton" type="button">
-                Pause
-            </button>
+    <!-- Song timer -->
+    <div class="song-timer">
+        <span id="currentTime">0:00</span>
 
-            <button id="stopButton" type="button">
-                Stop
-            </button>
-        </div>
+        <input
+            type="range"
+            id="songProgress"
+            value="0"
+            min="0"
+            max="100"
+        >
+
+        <span id="duration">0:00</span>
     </div>
-</div>
 
-    <h2>Our Music Collection</h2>
+    <!-- Music buttons -->
+    <div class="audio-controls">
+        <button id="playButton" type="button">Play</button>
+        <button id="pauseButton" type="button">Pause</button>
+        <button id="stopButton" type="button">Stop</button>
+    </div>
+</div> <!-- End audio-track -->
 
+</div> <!-- End audio-player -->
+
+<h2>Our Music Collection</h2>
     <p>
         Discover our latest songs and enjoy
         the unique sound of The Rhythm Band.
     </p>
 
-    <div class="music-container">
+    
+<div class="music-container">
 
-        <!-- Song 1 -->
-        <div class="music-card">
+    <!-- Album 1 -->
+    <div class="music-card">
 
-            <img src="images/album1.jpg" alt="Rhythm of Life album cover">
+        <img src="images/06-album-cover.png"
+             alt="Rhythm of Life album cover">
 
-
-            <h3>Rhythm of Life</h3>
-
-            <p>Album: The Beginning</p>
-
-            <p>Genre: Afro Pop</p>
-
-        </div>
-
-        <!-- Song 2 -->
-        <div class="music-card">
-
-            <img src="images/album2.jpg" alt="Dancing Tonight album cover">
-
-
-            <h3>Dancing Tonight</h3>
-
-            <p>Album: Endless Vibes</p>
-
-            <p>Genre: Pop</p>
-
-        </div>
-
-        <!-- Song 3 -->
-        <div class="music-card">
-
-            <img src="images/album3.jpg" alt="Never Give Up album cover">>
-
-            <h3>Never Give Up</h3>
-
-            <p>Album: Dreams</p>
-
-            <p>Genre: R&B</p>
-
-        </div>
+        <h3>Rhythm of Life</h3>
+        <p>Album: The Beginning</p>
+        <p>Genre: Afro Pop</p>
 
     </div>
 
-</section>
+    <!-- Album 2 -->
+    <div class="music-card">
+
+        <img src="images/01-band-performing.png"
+             alt="Dancing Tonight">
+
+        <h3>Dancing Tonight</h3>
+        <p>Album: Endless Vibes</p>
+        <p>Genre: Pop</p>
+
+    </div>
+
+    <!-- Album 3 -->
+    <div class="music-card">
+
+        <img src="images/05-concert-audience.png"
+             alt="Never Give Up">
+
+        <h3>Never Give Up</h3>
+        <p>Album: Dreams</p>
+        <p>Genre: R&B</p>
+
+    </div>
+
+</div>
 
         <!-- Fan Club Section -->
-        <!-- Fan Registration Section -->
+        <!-- Fan Registration Form -->
 <section id="signup" class="signup-section">
 
     <h2>Join Our Fan Club</h2>

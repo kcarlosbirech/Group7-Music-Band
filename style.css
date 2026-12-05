@@ -113,9 +113,7 @@ nav ul li a:hover {
     justify-content: center;
     text-align: center;
     padding: 100px 8%;
-    background:
-        linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
-        url("images/band-background.jpg") center/cover no-repeat;
+    background-color: #101010;
 }
 
 .hero-content {
@@ -674,4 +672,138 @@ nav ul li a:hover {
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
     }
+}
+.band-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.band-gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.band-gallery img:hover {
+    transform: scale(1.04);
+}
+
+@media (max-width: 768px) {
+    .band-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* CONCERT COUNTDOWN DESIGN */
+
+.countdown-container {
+    background: linear-gradient(135deg, #050505, #101b35, #000000);
+    padding: 45px 20px;
+    margin: 30px auto;
+    max-width: 900px;
+    text-align: center;
+    border-radius: 20px;
+    border: 2px solid #00e5ff;
+    box-shadow: 0 0 20px #00e5ff;
+}
+
+.countdown-container h3 {
+    color: white;
+    font-size: 30px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+#concertCountdown {
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 0 0 10px #00e5ff,
+                 0 0 20px #00e5ff;
+    line-height: 1.8;
+}
+
+/* Hover effect */
+
+.countdown-container:hover {
+    transform: scale(1.02);
+    transition: 0.4s;
+    box-shadow: 0 0 35px #00e5ff;
+}
+
+/* PROFESSIONAL MUSIC PLAYER */
+
+.audio-player {
+    background: linear-gradient(135deg, #080808, #14213d);
+    color: white;
+    text-align: center;
+    padding: 35px;
+    margin: 30px auto;
+    max-width: 700px;
+    border-radius: 20px;
+    border: 2px solid #00e5ff;
+    box-shadow: 0 0 20px #00e5ff;
+}
+
+.audio-player h3 {
+    color: #00e5ff;
+    font-size: 26px;
+}
+
+.audio-track {
+    padding: 20px;
+}
+
+.audio-track h4 {
+    font-size: 22px;
+}
+
+.audio-controls button {
+    background: #00bcd4;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    margin: 8px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.audio-controls button:hover {
+    background: #ffffff;
+    color: #000000;
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+.song-timer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #00e5ff;
+    margin: 20px 0;
+}
+
+#songProgress {
+    flex: 1;
+    accent-color: #00e5ff;
+    cursor: pointer;
+}
+.hero {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("images/rhythm-band-hero.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
