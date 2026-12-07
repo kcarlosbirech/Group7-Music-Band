@@ -113,3 +113,48 @@ if (audio && progress) {
         }
     });
 }
+
+// RHYTHM BAND FAN CLUB FORM
+
+const signupForm = document.getElementById("signupForm");
+const formMessage = document.getElementById("formMessage");
+
+if (signupForm && formMessage) {
+    signupForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const fullName = document.getElementById("fullname");
+        const email = document.getElementById("email");
+        const password = document.getElementById("password");
+        const country = document.getElementById("country");
+        const terms = document.getElementById("terms");
+
+        if (!fullName || !email || !password || !country || !terms) return;
+
+        if (!fullName.value.trim()) {
+            formMessage.textContent = "Please enter your full name.";
+            formMessage.style.color = "#ff6b6b";
+            fullName.focus();
+            return;
+        }
+
+        if (password.value.length < 8) {
+            formMessage.textContent = "Password must contain at least 8 characters.";
+            formMessage.style.color = "#ff6b6b";
+            password.focus();
+            return;
+        }
+
+        if (!terms.checked) {
+            formMessage.textContent = "Please agree to join the fan community.";
+            formMessage.style.color = "#ff6b6b";
+            terms.focus();
+            return;
+        }
+
+        formMessage.textContent =
+            "Welcome to the fan club, " + fullName.value.trim() + "! Registration successful.";
+        formMessage.style.color = "#00e5ff";
+        signupForm.reset();
+    });
+}
