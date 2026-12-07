@@ -831,6 +831,29 @@ nav ul li a:hover {
     accent-color: #00e5ff;
     cursor: pointer;
 }
+
+.back-to-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 10;
+    padding: 12px 18px;
+    border: 1px solid #00e5ff;
+    border-radius: 24px;
+    background-color: #101010;
+    color: #00e5ff;
+    font-weight: bold;
+    box-shadow: 0 0 12px rgba(0, 229, 255, 0.35);
+}
+
+.back-to-top:hover {
+    background-color: #00e5ff;
+    color: #101010;
+}
+
+.back-to-top[hidden] {
+    display: none;
+}
 .hero {
     background-image:
         linear-gradient(

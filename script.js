@@ -193,3 +193,24 @@ if (navigation && navToggle && primaryNavigation) {
         }
     });
 }
+
+// BACK TO TOP BUTTON
+const backToTopButton = document.getElementById("backToTop");
+
+if (backToTopButton) {
+    function updateBackToTopVisibility() {
+        backToTopButton.hidden = window.scrollY < 400;
+    }
+
+    window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
+
+    backToTopButton.addEventListener("click", function () {
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollTo({
+            top: 0,
+            behavior: prefersReducedMotion ? "auto" : "smooth"
+        });
+    });
+
+    updateBackToTopVisibility();
+}
