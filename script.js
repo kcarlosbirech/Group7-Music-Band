@@ -158,3 +158,38 @@ if (signupForm && formMessage) {
         signupForm.reset();
     });
 }
+
+// MOBILE NAVIGATION MENU
+const navigation = document.querySelector("header nav");
+const navToggle = document.getElementById("navToggle");
+const primaryNavigation = document.getElementById("primaryNavigation");
+
+if (navigation && navToggle && primaryNavigation) {
+    navigation.classList.add("menu-ready");
+
+    function closeNavigation() {
+        navToggle.setAttribute("aria-expanded", "false");
+        primaryNavigation.classList.remove("is-open");
+    }
+
+    navToggle.addEventListener("click", function () {
+        const isExpanded = navToggle.getAttribute("aria-expanded") === "true";
+        navToggle.setAttribute("aria-expanded", String(!isExpanded));
+        primaryNavigation.classList.toggle("is-open", !isExpanded);
+    });
+
+    primaryNavigation.addEventListener("click", function (event) {
+        if (event.target instanceof Element && event.target.closest("a")) {
+            closeNavigation();
+        }
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            const wasExpanded = navToggle.getAttribute("aria-expanded") === "true";
+            closeNavigation();
+
+            if (wasExpanded) navToggle.focus();
+        }
+    });
+}
