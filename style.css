@@ -878,3 +878,48 @@ nav ul li a:hover {
     background-position: center;
     background-repeat: no-repeat;
 }
+/* Cherophv Contribution: Improved Music Collection */
+
+.music-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.music-card {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #00d4ff;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #202020, #101010);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.music-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 212, 255, 0.3);
+}
+
+.music-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Tablet layout */
+@media (max-width: 768px) {
+    .music-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 500px) {
+    .music-container {
+        grid-template-columns: 1fr;
+    }
+}
