@@ -1,6 +1,14 @@
 
 // RHYTHM BAND CONCERT COUNTDOWN
 
+const loader = document.getElementById("loader");
+
+window.addEventListener("load", function () {
+    if (loader) {
+        loader.classList.add("is-hidden");
+    }
+});
+
 const countdown = document.getElementById("concertCountdown");
 
 const concertDate = new Date("2026-12-20T18:00:00").getTime();
