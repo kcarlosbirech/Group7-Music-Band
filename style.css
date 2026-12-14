@@ -910,6 +910,39 @@ nav ul li a:hover {
     border-radius: 10px;
 }
 
+.music-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 10px;
+    margin: 15px 0 5px;
+}
+
+.playlist-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.playlist-link {
+    display: inline-block;
+    padding: 10px 14px;
+    border: 1px solid #00e5ff;
+    border-radius: 20px;
+    background: #00bcd4;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.playlist-link:hover,
+.playlist-link:focus-visible {
+    background: #ffffff;
+    color: #000000;
+}
+
 /* Tablet layout */
 @media (max-width: 768px) {
     .music-container {
